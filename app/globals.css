@@ -1,0 +1,298 @@
+@import "tailwindcss";
+
+/* =========================================================
+   TD_AXIS DESIGN SYSTEM TOKENS & TYPOGRAPHY
+   ========================================================= */
+:root {
+  --bg-dark: #0f0f0f;
+  --text-light: #dbdbd7;
+  --text-dark: #0f0f0f;
+  --text-muted: #5c5c5c;
+  --border-dark: #2e2e2e;
+  --overlay-dark: rgba(5, 5, 5, 0.3);
+  --accent-lime: #d4ff00;
+  --accent-lime-p3: color(display-p3 0.862569 0.99187 0.308872);
+  --white: #ffffff;
+  --black: #000000;
+}
+
+/* Lenis smooth scroll base rules */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+
+.lenis [data-lenis-prevent],
+.lenis [data-lenis-prevent-wheel],
+.lenis [data-lenis-prevent-touch] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+.lenis.lenis-autoToggle {
+  transition-property: overflow;
+  transition-duration: 1ms;
+  transition-behavior: allow-discrete;
+}
+
+html {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  font-family: var(--font-body), "IBM Plex Sans", sans-serif;
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  margin: 0;
+}
+
+.axis-text {
+  font-feature-settings: "blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on;
+}
+
+/* =========================================================
+   EXACT FRAMER TYPOGRAPHY PRESETS
+   ========================================================= */
+.type-hero {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: clamp(72px, 13.33vw, 192px);
+  line-height: 0.9em;
+  letter-spacing: -0.07em;
+  color: var(--accent-lime);
+  color: var(--accent-lime-p3);
+}
+
+.type-hero-cta {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: clamp(28px, 3.33vw, 48px);
+  line-height: 1.1em;
+  letter-spacing: -0.04em;
+  color: var(--accent-lime);
+  color: var(--accent-lime-p3);
+}
+
+/* .framer-styles-preset-v0er3x */
+.type-section-h2 {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: 180px;
+  line-height: 1em;
+  letter-spacing: -0.06em;
+  text-transform: uppercase;
+}
+
+/* .framer-styles-preset-g51s71 */
+.type-process-title {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: 108px;
+  line-height: 1em;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+/* .framer-styles-preset-1jjt2e4 */
+.type-card-title {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: 76px;
+  line-height: 1.1em;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+/* .framer-styles-preset-1jdovts */
+.type-price {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 1.1em;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+/* .framer-styles-preset-15z5j7k */
+.type-nav-label {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.1em;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+/* Nav links */
+.type-nav-link {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1em;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+/* .framer-styles-preset-1o7jg7x */
+.type-eyebrow {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.1em;
+  letter-spacing: 0em;
+  text-transform: uppercase;
+}
+
+/* Intro Large Statement */
+.type-intro-lead {
+  font-family: var(--font-body), "IBM Plex Sans", sans-serif;
+  font-weight: 500;
+  font-size: clamp(34px, 5.55vw, 80px);
+  line-height: 1.16em;
+  letter-spacing: -0.04em;
+}
+
+/* .framer-styles-preset-dt1jmj */
+.type-body-lg {
+  font-family: var(--font-body), "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.2em;
+  letter-spacing: -0.02em;
+}
+
+/* .framer-styles-preset-1tyddkw */
+.type-body-md {
+  font-family: var(--font-body), "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.4em;
+  letter-spacing: -0.01em;
+}
+
+/* Form input & textarea */
+.type-input {
+  font-family: var(--font-body), "IBM Plex Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.2em;
+  letter-spacing: 0em;
+}
+
+/* Giant Footer Wordmark */
+.type-footer-wordmark {
+  font-family: var(--font-display), "Antonio", sans-serif;
+  font-weight: 600;
+  font-size: clamp(56px, 21.5vw, 319px);
+  line-height: 1em;
+  letter-spacing: -0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (max-width: 1199px) {
+  .type-section-h2 {
+    font-size: 120px;
+  }
+  .type-process-title {
+    font-size: 64px;
+  }
+  .type-card-title {
+    font-size: 60px;
+  }
+  .type-nav-label {
+    font-size: 24px;
+  }
+  .type-body-lg {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 809px) {
+  .type-section-h2 {
+    font-size: 72px;
+  }
+  .type-process-title {
+    font-size: 52px;
+  }
+  .type-card-title {
+    font-size: 44px;
+  }
+  .type-nav-label {
+    font-size: 20px;
+  }
+  .type-body-lg {
+    font-size: 20px;
+    line-height: 1.3em;
+  }
+}
+
+/* =========================================================
+   ROLLING CHARACTER HOVER EFFECT (EXACT TEXT-SHADOW TRICK)
+   ========================================================= */
+.rolling-text {
+  --rolling-line: 1em;
+  --rolling-color: currentColor;
+  display: inline-flex;
+  overflow: hidden;
+  width: max-content;
+  user-select: none;
+  text-shadow: 0 var(--rolling-line) 0 var(--rolling-color);
+}
+
+.rolling-text span {
+  display: block;
+  backface-visibility: hidden;
+  white-space: pre;
+  flex-shrink: 0;
+  font-family: inherit;
+  font-weight: inherit;
+  font-style: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
+  line-height: var(--rolling-line);
+  color: var(--rolling-color);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--char-index, 0) * var(--rolling-step, 16ms));
+}
+
+.group:hover .rolling-text span,
+.rolling-text:hover span {
+  transform: translateY(calc(-1 * var(--rolling-line)));
+}
+
+/* =========================================================
+   HERO 10-STEP FILM GRAIN NOISE OVERLAY
+   ========================================================= */
+@keyframes heroGrainShift {
+  0%   { transform: translate3d(0%, 0%, 0); }
+  10%  { transform: translate3d(-5%, -10%, 0); }
+  20%  { transform: translate3d(-15%, 5%, 0); }
+  30%  { transform: translate3d(7%, -25%, 0); }
+  40%  { transform: translate3d(-5%, 25%, 0); }
+  50%  { transform: translate3d(-15%, 10%, 0); }
+  60%  { transform: translate3d(15%, 0%, 0); }
+  70%  { transform: translate3d(0%, 15%, 0); }
+  80%  { transform: translate3d(3%, 35%, 0); }
+  90%  { transform: translate3d(-10%, 10%, 0); }
+  100% { transform: translate3d(0%, 0%, 0); }
+}
+
+.hero-grain-layer {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+  background-repeat: repeat;
+  animation: heroGrainShift 8s steps(10, start) infinite;
+}
